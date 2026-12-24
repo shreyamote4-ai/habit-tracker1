@@ -40,7 +40,7 @@ HabitTracker/
 
 ### Homepage
 
-![Habit Tracker Homepage](images/homepage.png)
+/home/exam/Downloads
 
 ### Dashboard
 
